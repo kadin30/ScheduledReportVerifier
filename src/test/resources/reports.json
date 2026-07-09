@@ -1,0 +1,250 @@
+[
+  {
+    "reportName": "QA_CS_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_FD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CM_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CTV_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_VIDEO_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_GEO_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_FR_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_HCPM_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_MMH_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_MMDCMD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_MMDCMP_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_AF_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_RMMA_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_RMMSD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_RMMUD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+
+
+  {
+    "reportName": "STG_CS_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_FD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_CM_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_CTV_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_VIDEO_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_GEO_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_FR_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_HCPM_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_MMH_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_MMDCMD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_MMDCMP_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_AF_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_RMMA_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_RMMSD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "STG_RMMUD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_WEDNESDAY_7DAY",
+    "frequency": "WEEKLY",
+    "schedule": [
+      "WEDNESDAY"
+    ]
+  },
+  {
+    "reportName": "QA_CS_MONTHLY_7DAY",
+    "frequency": "MONTHLY",
+    "schedule": [
+      "8"
+    ]
+  },
+
+  {
+    "reportName": "STG_CS_WEDNESDAY_7DAY",
+    "frequency": "WEEKLY",
+    "schedule": ["WEDNESDAY"]
+  },
+  {
+    "reportName": "STG_CS_MONTHLY_7DAY",
+    "frequency": "MONTHLY",
+    "schedule": ["8"]
+  },
+  {
+    "reportName": "QA_CS_DAILY_1DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_14DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_30DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+
+  {
+    "reportName": "QA_CS_DAILY_60DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_90DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_120DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_PRIOR_MONTH",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_MONTH_TO_DATE",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_PREVIOUS_CURRENT_MONTH",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_PRIOR_QUARTER",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_QUARTER_TO_DATE",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_PREV_CURR_QUARTER",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_YEAR_TO_DATE",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "QA_CS_DAILY_CUSTOM_DATE",
+    "frequency": "DAILY",
+    "schedule": []
+  }
+]
