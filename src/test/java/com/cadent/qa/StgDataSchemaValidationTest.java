@@ -24,7 +24,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 class StgDataSchemaValidationTest {
 
-    private static final String STG_DATA_DIR = "src/test/resources/STG_DATA"; // Update path as needed
+    private static final String STG_DATA_DIR = "src/test/resources/QA_DATA"; // Update path as needed
     private static final String REFERENCE_EXCEL_PATH = "src/test/resources/Reference_Dimensions.xlsx"; // Update path
 
     // Cache to hold Expected Schemas: Map<"api-uri-name", List<"Expected Headers">>
