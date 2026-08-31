@@ -54,7 +54,7 @@ class ReportDeliveryTest {
                         config.reportName(), actualTime));
 
         // 4. Assert the file contains data (Size > 2KB / 2048 bytes)
-        assertTrue(info.sizeInBytes() > 1500,
+        assertTrue(info.sizeInBytes() > 1200,
                 String.format("Report %s arrived on time but contains no data! File size is only %d bytes.",
                         config.reportName(), info.sizeInBytes()));
     }

@@ -246,5 +246,81 @@
     "reportName": "QA_CS_DAILY_CUSTOM_DATE",
     "frequency": "DAILY",
     "schedule": []
+  },
+
+  {
+    "reportName": "PROD_CS_DAILY_7_DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_FD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_CM_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_CTV_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_VIDEO_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_GEO_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_FR_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_HCPM_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_MMH_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_MMDCMD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_MMDCMP_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_AF_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_RMMA_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_RMMSD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
+  },
+  {
+    "reportName": "PROD_RMMUD_DAILY_7DAY",
+    "frequency": "DAILY",
+    "schedule": []
   }
 ]
